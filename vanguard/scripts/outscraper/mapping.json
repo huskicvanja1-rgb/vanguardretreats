@@ -1,0 +1,66 @@
+{
+  "source_fields": {
+    "name": "name",
+    "website": "website",
+    "phone": "phone",
+    "address": "address",
+    "google_maps_url": "google_maps_url",
+    "lat": "lat",
+    "lng": "lng",
+    "rating": "rating",
+    "reviews": "reviews_count",
+    "place_id": "place_id"
+  },
+  "target_fields": {
+    "name": "name",
+    "slug": "slug",
+    "shortDescription": "shortDescription",
+    "longDescription": "longDescription",
+    "categories": "categories",
+    "region": "region",
+    "country": "country",
+    "city": "city",
+    "address": "address",
+    "googleMapsUrl": "googleMapsUrl",
+    "priceFrom": "priceFrom",
+    "currency": "currency",
+    "priceUnit": "priceUnit",
+    "durationMinDays": "durationMinDays",
+    "durationMaxDays": "durationMaxDays",
+    "privacyType": "privacyType",
+    "fixedDates": "fixedDates",
+    "accommodationType": "accommodationType",
+    "languages": "languages",
+    "highlights": "highlights",
+    "facilities": "facilities",
+    "includes": "includes",
+    "featured": "featured",
+    "verified": "verified",
+    "rating": "rating",
+    "reviewsCount": "reviewsCount",
+    "testimonials": "testimonials",
+    "verifiedSignals": "verifiedSignals",
+    "partnerName": "partnerName",
+    "partnerEmail": "partnerEmail",
+    "contactEmail": "contactEmail",
+    "contactFormUrl": "contactFormUrl",
+    "images": "images"
+  },
+  "verification_rules": {
+    "verified": {
+      "rating_gte": 4.5,
+      "reviews_gte": 25,
+      "has_website": true
+    },
+    "featured": {
+      "rating_gte": 4.7,
+      "reviews_gte": 75,
+      "has_website": true
+    },
+    "premium_only": {
+      "rating_gte": 4.5,
+      "reviews_gte": 25,
+      "has_website": true
+    }
+  }
+}

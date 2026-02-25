@@ -1,0 +1,125 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Category {
+  PERFORMANCE
+  LONGEVITY
+  BIOHACKING
+  EXECUTIVE_RESET
+}
+
+enum Region {
+  EUROPE
+  USA
+  BALI
+  THAILAND
+  DUBAI
+  OTHER
+}
+
+enum Currency {
+  EUR
+  USD
+  GBP
+}
+
+enum PriceUnit {
+  WEEK
+  PROGRAM
+  NIGHT
+}
+
+enum PrivacyType {
+  PRIVATE
+  GROUP
+  BOTH
+}
+
+enum LeadType {
+  AVAILABILITY
+  PRIVATE_MATCH
+}
+
+enum Role {
+  ADMIN
+  USER
+}
+
+model Retreat {
+  id                String         @id @default(cuid())
+  name              String
+  slug              String         @unique
+  shortDescription  String
+  longDescription   String
+  categories        Category[]
+  region            Region
+  country           String
+  city              String?
+  priceFrom         Int
+  currency          Currency
+  priceUnit         PriceUnit
+  durationMinDays   Int
+  durationMaxDays   Int
+  privacyType       PrivacyType
+  accommodationType String
+  languages         String[]
+  highlights        String[]
+  facilities        String[]
+  includes          String[]
+  featured          Boolean        @default(false)
+  verified          Boolean        @default(false)
+  partnerName       String?
+  partnerEmail      String?
+  images            RetreatImage[]
+  createdAt         DateTime       @default(now())
+  updatedAt         DateTime       @updatedAt
+}
+
+model RetreatImage {
+  id        String  @id @default(cuid())
+  retreatId String
+  url       String
+  alt       String
+  sortOrder Int     @default(0)
+  retreat   Retreat @relation(fields: [retreatId], references: [id], onDelete: Cascade)
+}
+
+model Lead {
+  id            String    @id @default(cuid())
+  type          LeadType
+  retreatId     String?
+  name          String
+  email         String
+  country       String
+  startDateFrom DateTime?
+  startDateTo   DateTime?
+  budgetFrom    Int?
+  budgetTo      Int?
+  notes         String?
+  consent       Boolean
+  createdAt     DateTime  @default(now())
+}
+
+model User {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  name         String?
+  passwordHash String
+  role         Role     @default(USER)
+  createdAt    DateTime @default(now())
+}
+
+model Guide {
+  id        String   @id @default(cuid())
+  slug      String   @unique
+  title     String
+  excerpt   String
+  content   String
+  createdAt DateTime @default(now())
+}

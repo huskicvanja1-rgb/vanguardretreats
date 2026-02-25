@@ -1,0 +1,39 @@
+{
+  "categories": ["PERFORMANCE", "LONGEVITY", "BIOHACKING", "EXECUTIVE_RESET"],
+  "privacyTypes": ["PRIVATE", "GROUP", "BOTH"],
+  "priceUnits": ["WEEK", "PROGRAM", "NIGHT"],
+  "durationBuckets": [
+    { "label": "3-5", "minDays": 3, "maxDays": 5 },
+    { "label": "6-8", "minDays": 6, "maxDays": 8 },
+    { "label": "9-14", "minDays": 9, "maxDays": 14 },
+    { "label": "14+", "minDays": 14, "maxDays": 30 }
+  ],
+  "facilities": [
+    "COLD_PLUNGE",
+    "ICE_BATH",
+    "SAUNA",
+    "VO2_TESTING",
+    "BLOODWORK",
+    "DIAGNOSTICS",
+    "RED_LIGHT",
+    "HBOT",
+    "BREATHWORK",
+    "STRENGTH_TRAINING",
+    "MOBILITY",
+    "NUTRITION_PLAN",
+    "SLEEP_TRACKING",
+    "MASSAGE",
+    "YOGA",
+    "MEDITATION",
+    "MINDFULNESS",
+    "PHYSIO",
+    "HIIT",
+    "HIKING",
+    "RECOVERY_POOL",
+    "CRYOTHERAPY",
+    "NEUROFEEDBACK",
+    "ALTITUDE_TRAINING",
+    "HYDROTHERAPY"
+  ],
+  "accommodationTypes": ["RESORT", "VILLA", "CLINIC", "CAMP", "BOUTIQUE_HOTEL", "ESTATE"]
+}

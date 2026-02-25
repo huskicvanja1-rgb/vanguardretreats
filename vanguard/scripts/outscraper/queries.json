@@ -1,0 +1,28 @@
+{
+  "regions": {
+    "EUROPE": ["Switzerland", "Austria", "France", "Portugal", "Greece"],
+    "USA": ["United States"],
+    "BALI": ["Indonesia", "Bali"],
+    "THAILAND": ["Thailand"],
+    "DUBAI": ["United Arab Emirates", "Dubai", "UAE"],
+    "OTHER": ["Monaco", "Spain", "Italy"]
+  },
+  "queries": [
+    "performance retreat",
+    "longevity retreat",
+    "biohacking retreat",
+    "executive reset retreat",
+    "high performance retreat",
+    "executive performance retreat",
+    "performance institute",
+    "longevity clinic",
+    "executive recovery retreat",
+    "performance lab retreat"
+  ],
+  "quality_filters": {
+    "min_rating": 4.5,
+    "min_reviews": 25,
+    "must_have_website": true,
+    "exclude_keywords": ["yoga studio", "spa day", "detox", "budget", "cheap", "hostel", "backpacker"]
+  }
+}
